@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Simple Dashboard</string>
+    <string name="dashboard">DashBoard</string>
+    <string name="backArrow">Back Arrow</string>
+    <string name="setting_img">Setting</string>
+    <string name="james_smith">James Smith</string>
+    <string name="james_Desc">Indian Institute of Technology</string>
+    <string name="btn1_text">TODO LIST</string>
+    <string name="btn2_text">Edit Profile</string>
+    <string name="grid_btn1_txt">CONTRIBUTE</string>
+    <string name="grid_btn2_txt">PRACTICE</string>
+    <string name="grid_btn6_txt">SETTINGS</string>
+    <string name="grid_btn3_txt">LEARN</string>
+    <string name="grid_btn4_txt">INTERESTS</string>
+    <string name="grid_btn5_txt">HELP</string>
+    <string name="bn_home">Home</string>
+    <string name="bn_search">Search</string>
+    <string name="bn_profile">Profile</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="create_task">Create Task</string>
+    <string name="save">Save</string>
+    <string name="task_name">Task Name</string>
+    <string name="end_date">End Date</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="description">Description</string>
+    <string name="priority">Priority</string>
+    <string name="main_photo">Main Photo</string>
+    <string name="abhi_umale">Abhi Umale</string>
+    <string name="user_bio">Computer Science Student</string>
+    <string name="about_me">About Me</string>
+    <string name="about_Desc">Abhi Umale, BCA student passionate about Android app development, eager to create innovative apps and continuously enhance coding skills and creativity.</string>
+    <string name="education">Education</string>
+    <string name="edu_desc">GH Raisoni University Amravati</string>
+    <string name="insta_logo">Insta Logo</string>
+    <string name="social">Social</string>
+    <string name="tasks">Tasks</string>
+    <string name="home">Home</string>
+    <string name="task">Tasks</string>
+    <string name="search">Search</string>
+</resources>
